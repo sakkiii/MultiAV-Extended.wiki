@@ -3,18 +3,18 @@ Research a possibility to extend the list of supported backends.
 The list is taken from https://metadefender.opswat.com/
 
 - [x] AegisLab ❌ Does not seem to have Linux version.
-- [x] Avast
-- [x] AVG
-- [x] Avira
-- [x] BitDefender
-- [x] ClamAV
+- [x] Avast :heavy_check_mark:
+- [x] AVG :heavy_check_mark:
+- [x] Avira :heavy_check_mark:
+- [x] BitDefender :heavy_check_mark:
+- [x] ClamAV :heavy_check_mark:
 - [x] Comodo :heavy_check_mark:
 - [x] DrWeb :heavy_check_mark:
 - [ ] Emsisoft
-- [x] EScan 
+- [x] EScan  :heavy_check_mark:
 - [ ] Fortinet
-- [x] FProt 
-- [x] FSecure 
+- [x] FProt  :heavy_check_mark:
+- [x] FSecure  :heavy_check_mark:
 - [ ] Hauri
 - [ ] Jiangmin
 - [ ] Preventon

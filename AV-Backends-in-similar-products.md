@@ -1,0 +1,45 @@
+Research a possibility to extend the list of supported backends.
+
+The list is taken from https://metadefender.opswat.com/
+
+- [x] AegisLab ❌ Does not seem to have Linux version.
+- [x] Avast
+- [x] AVG
+- [x] Avira
+- [x] BitDefender
+- [x] ClamAV
+- [x] Comodo :heavy_check_mark:
+- [x] DrWeb :heavy_check_mark:
+- [ ] Emsisoft
+- [x] EScan 
+- [ ] Fortinet
+- [x] FProt 
+- [x] FSecure 
+- [ ] Hauri
+- [ ] Jiangmin
+- [ ] Preventon
+- [x] Sophos :heavy_check_mark:
+- [ ] SUPERAntiSpyware
+- [ ] TACHYON
+- [ ] TrendMicro
+- [ ] TrendMicro House Call
+- [ ] Xvirus Personal Guard
+- [ ] Ahnlab
+- [ ] Antiy
+- [ ] ByteHero
+- [ ] Cyren
+- [ ] Filseclab
+- [ ] Huorong
+- [ ] Ikarus
+- [ ] K7
+- [x] Kaspersky :heavy_check_mark:
+- [x] McAfee :heavy_check_mark:
+- [ ] NANOAV
+- [ ] Quick Heal
+- [ ] VirusBlokAda
+- [x] Windows Defender :heavy_check_mark:
+- [ ] Zillya!
+- [ ] Vir.IT EXplorer
+- [ ] CrowdStrike Falcon ML
+- [ ] RocketCyber
+- [ ] Webroot SMD
